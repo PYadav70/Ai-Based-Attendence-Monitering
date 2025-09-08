@@ -13,7 +13,7 @@ const mockProfile = {
   phone: "+1 (555) 123-4567",
   rollNo: "CS2021001",
   studentId: "STU001",
-  class: "CS-A",
+  class: "CSE-A",
   section: "A",
   department: "Computer Science",
   year: "3rd Year",

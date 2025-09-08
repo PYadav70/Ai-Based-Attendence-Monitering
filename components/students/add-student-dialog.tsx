@@ -179,7 +179,7 @@ export function AddStudentDialog({ open, onOpenChange, onAdd }: AddStudentDialog
 
           <div className="grid grid-cols-2 gap-4">
             <div className="space-y-2">
-              <Label htmlFor="class">Class *</Label>
+              <Label htmlFor="class">Branch *</Label>
               <Input
                 id="class"
                 placeholder="e.g., 10th"

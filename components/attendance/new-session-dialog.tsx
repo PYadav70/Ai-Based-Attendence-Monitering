@@ -104,10 +104,10 @@ export function NewSessionDialog({ open, onOpenChange, onCreate }: NewSessionDia
                   <SelectValue placeholder="Select class" />
                 </SelectTrigger>
                 <SelectContent>
-                  <SelectItem value="9th">9th Grade</SelectItem>
-                  <SelectItem value="10th">10th Grade</SelectItem>
-                  <SelectItem value="11th">11th Grade</SelectItem>
-                  <SelectItem value="12th">12th Grade</SelectItem>
+                  <SelectItem value="CSE">CSE</SelectItem>
+                  <SelectItem value="IT">IT</SelectItem>
+                  <SelectItem value="CSE AIML">CSE AIML</SelectItem>
+                  <SelectItem value="CSE AI">CSE AI</SelectItem>
                 </SelectContent>
               </Select>
             </div>
@@ -140,13 +140,13 @@ export function NewSessionDialog({ open, onOpenChange, onCreate }: NewSessionDia
                 <SelectValue placeholder="Select subject" />
               </SelectTrigger>
               <SelectContent>
-                <SelectItem value="Mathematics">Mathematics</SelectItem>
-                <SelectItem value="Physics">Physics</SelectItem>
-                <SelectItem value="Chemistry">Chemistry</SelectItem>
-                <SelectItem value="Biology">Biology</SelectItem>
-                <SelectItem value="English">English</SelectItem>
-                <SelectItem value="History">History</SelectItem>
-                <SelectItem value="Geography">Geography</SelectItem>
+                <SelectItem value="Mathematics">DBMS</SelectItem>
+                <SelectItem value="Physics">OS</SelectItem>
+                <SelectItem value="Chemistry">MATHEMATICS</SelectItem>
+                <SelectItem value="Biology">PYTHON</SelectItem>
+                <SelectItem value="English">OOPS</SelectItem>
+                <SelectItem value="History">JAVA</SelectItem>
+                <SelectItem value="Geography">C++</SelectItem>
               </SelectContent>
             </Select>
           </div>

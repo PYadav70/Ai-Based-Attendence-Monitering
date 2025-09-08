@@ -45,7 +45,7 @@ export function StudentsTable({ students, onUpdate, onDelete }: StudentsTablePro
               <TableHead>Student</TableHead>
               <TableHead>Student ID</TableHead>
               <TableHead>Roll No</TableHead>
-              <TableHead>Class</TableHead>
+              <TableHead>Branch</TableHead>
               <TableHead>Section</TableHead>
               <TableHead>Contact</TableHead>
               <TableHead className="text-right">Actions</TableHead>
