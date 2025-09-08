@@ -101,7 +101,7 @@ export function NewSessionDialog({ open, onOpenChange, onCreate }: NewSessionDia
                 onValueChange={(value) => setFormData((prev) => ({ ...prev, class: value }))}
               >
                 <SelectTrigger>
-                  <SelectValue placeholder="Select class" />
+                  <SelectValue placeholder="Select branch" />
                 </SelectTrigger>
                 <SelectContent>
                   <SelectItem value="CSE">CSE</SelectItem>
